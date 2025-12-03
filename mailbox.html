@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Your Letter</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="mailbox-page">
+
+<!-- Floating hearts on top layer -->
+<div id="heartsContainer" aria-hidden="true"></div>
+
+<!-- Sparkles background -->
+<div class="sparkles" id="sparkles"></div>
+
+<!-- Falling flowers container -->
+<div id="flowers" aria-hidden="true"></div>
+
+<!-- Center mailbox + envelope -->
+<main class="mailbox-main">
+  <h1 class="page-title">HAPPY BIRTHDAY AKSHI 🎉✨</h1>
+
+  <div class="envelope-wrap">
+    <!-- Envelope box -->
+    <div class="envelope" id="envelope" aria-label="envelope" role="button" tabindex="0">
+      <div class="top-flap" id="topFlap"></div>
+
+      <!-- Letter sits inside -->
+      <article class="letter" id="letter">
+        <h2>To Akshi 💙</h2>
+        <div class="letter-text">
+          <p>
+            Hii…<br>
+            Some connections don’t need many words — they simply hold a special place on their own.
+            That’s exactly what your presence feels like.
+          </p>
+          <p>
+            I truly hope life continues to give you reasons to smile, just as you naturally bring positivity to the people around you.
+            You’re really special, even if you don’t  realize it.
+          </p>
+          <p>
+            Also… I have a small birthday gift for you.
+            Whenever you’re free, please let me know a suitable date and time — I’d like to give it to you in person.
+          </p>
+          <p>
+            💙 Take care, always.
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <div class="tap-hint">Tap the envelope to open 💌</div>
+  </div>
+</main>
+
+<!-- Canvas for confetti (will be used by JS) -->
+<canvas id="confettiCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
